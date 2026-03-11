@@ -3,3 +3,19 @@
 /.vs/drone-control-flask-system
 .vs/drone-control-flask-system/FileContentIndex/cc38cb4a-1baa-4834-a3b1-e2604a232397.vsidx
 .vs/drone-control-flask-system/v17/.suo
+
+# ArduPilot (external dependency - clone separately)
+level-0-learning/02-sitl/ardupilot/
+level-0-learning/02-sitl/build/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
