@@ -99,11 +99,11 @@
 
 ### Fase 0.1: Laboratorio Personal
 - [x] **0.1.1** Crear estructura `level-0-learning/` (4 carpetas)
-- [ ] **0.1.2** Instalar ArduPilot SITL (simulador gratuito)
-- [ ] **0.1.3** Levantar simulador, ver mensajes MAVLink en consola
-- [ ] **0.1.4** Documentar "¿Qué es MAVLink?" en glosario
-- [ ] **0.1.5** Crear `mavlink_echo.py` (primer script de conexión)
-- [ ] **0.1.6** **CHECKPOINT:** ¿Veo coordenadas cambiando en tiempo real?
+- [x] **0.1.2** Instalar ArduPilot SITL (simulador gratuito)
+- [x] **0.1.3** Levantar simulador, ver mensajes MAVLink en consola
+- [x] **0.1.4** Documentar "¿Qué es MAVLink?" en glosario
+- [x] **0.1.5** Crear `mavlink_echo.py` (primer script de conexión)
+- [x] **0.1.6** **CHECKPOINT:** ¿Veo coordenadas cambiando en tiempo real?
 
 ### Fase 0.2: Primer API
 - [ ] **0.2.1** FastAPI "hola mundo"
